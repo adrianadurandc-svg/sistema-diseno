@@ -1,0 +1,18 @@
+/* Minimal reset for the /print/* capture routes — no Tailwind, no app chrome.
+   box-sizing: border-box is required so padding inside fixed-size canvases
+   (Frame, DocumentPage) doesn't inflate past the captured dimensions. */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #ffffff;
+}
