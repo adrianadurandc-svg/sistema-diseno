@@ -60,8 +60,8 @@ export function generateLandingHtml(content: Content): string {
 <!-- Google Fonts loaded non-blocking: the page renders immediately with system
      fonts (see --font-heading/--font-body below) whether or not this reaches
      the network, so the file stays truly self-contained on any hosting. -->
-<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap" onload="this.onload=null;this.rel='stylesheet'">
-<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap"></noscript>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"></noscript>
 <style>
   :root {
     --ink: ${colors.ink};
@@ -71,7 +71,7 @@ export function generateLandingHtml(content: Content): string {
     --yellow: ${colors.yellow};
     --white: ${colors.white};
     --font-heading: "Poppins", system-ui, sans-serif;
-    --font-body: "Inter", system-ui, sans-serif;
+    --font-body: "Poppins", system-ui, sans-serif;
   }
   * { box-sizing: border-box; }
   body { margin: 0; font-family: var(--font-body); color: var(--ink); background: var(--white); }

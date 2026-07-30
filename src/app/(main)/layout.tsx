@@ -1,16 +1,18 @@
 import type { Metadata } from "next";
-import { Poppins, Inter } from "next/font/google";
+import { Poppins } from "next/font/google";
 import Link from "next/link";
 import { Logo } from "@/components/Logo";
 import "../globals.css";
 
+// Grupo Elena's design system uses one family (Poppins, 400–800) for both
+// display and body text — see readme.md in the Claude Design project.
 const heading = Poppins({
   variable: "--font-heading",
   subsets: ["latin"],
   weight: ["500", "600", "700", "800"],
 });
 
-const body = Inter({
+const body = Poppins({
   variable: "--font-body",
   subsets: ["latin"],
   weight: ["400", "500", "600", "700"],

@@ -1,13 +1,15 @@
-import { Poppins, Inter } from "next/font/google";
+import { Poppins } from "next/font/google";
 import "../print.css";
 
+// Same single-family choice as (main)/layout.tsx — kept in sync with
+// Grupo Elena's Claude Design system (Poppins for both display and body).
 const heading = Poppins({
   variable: "--font-heading",
   subsets: ["latin"],
   weight: ["500", "600", "700", "800"],
 });
 
-const body = Inter({
+const body = Poppins({
   variable: "--font-body",
   subsets: ["latin"],
   weight: ["400", "500", "600", "700"],

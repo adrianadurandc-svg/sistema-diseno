@@ -4,13 +4,14 @@
   --background: #f7f8f5;
   --foreground: #0e140e;
 
-  /* Grupo Elena brand palette (from Adobe Express brand library) */
-  --brand-ink: #0e140e;
-  --brand-green: #4ee635;
-  --brand-green-alt: #57ef40;
-  --brand-green-light: #9ae38f;
-  --brand-yellow: #f2f10f;
-  --brand-yellow-light: #f8fc1c;
+  /* Grupo Elena brand palette — synced from the real Claude Design system
+     (tokens/colors.css in project 686ad5f0-7873-4c26-8ee1-7ed1d9d37958). */
+  --brand-ink: #12200c;
+  --brand-green: #499a13;
+  --brand-green-alt: #6bb520;
+  --brand-green-light: #cdea9a;
+  --brand-yellow: #bbdc12;
+  --brand-yellow-light: #dcef82;
   --brand-white: #ffffff;
 }
 
