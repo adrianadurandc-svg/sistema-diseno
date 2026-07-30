@@ -1,0 +1,97 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f7f8f5;
+  --foreground: #0e140e;
+
+  /* Grupo Elena brand palette — synced from the real Claude Design system
+     (tokens/colors.css in project 686ad5f0-7873-4c26-8ee1-7ed1d9d37958). */
+  --brand-ink: #12200c;
+  --brand-green: #499a13;
+  --brand-green-alt: #6bb520;
+  --brand-green-light: #cdea9a;
+  --brand-yellow: #bbdc12;
+  --brand-yellow-light: #dcef82;
+  --brand-white: #ffffff;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-body);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-body), Arial, Helvetica, sans-serif;
+}
+
+/* App chrome (forms, nav, cards) — the exported pieces never use these classes,
+   they're styled with inline styles from design-system/tokens.ts for export fidelity. */
+
+.input {
+  width: 100%;
+  border-radius: 0.6rem;
+  border: 1px solid rgba(14, 20, 14, 0.15);
+  background: white;
+  padding: 0.55rem 0.75rem;
+  font-size: 0.9rem;
+  color: var(--brand-ink);
+  outline: none;
+  transition: border-color 0.15s ease;
+}
+
+.input:focus {
+  border-color: var(--brand-green-alt);
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 0.65rem;
+  padding: 0.6rem 1.1rem;
+  font-weight: 600;
+  font-size: 0.9rem;
+  background: var(--brand-ink);
+  color: white;
+  transition: opacity 0.15s ease;
+}
+
+.btn:hover {
+  opacity: 0.85;
+}
+
+.btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.btn-accent {
+  background: var(--brand-green-alt);
+  color: var(--brand-ink);
+}
+
+.btn-ghost {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--brand-ink);
+  opacity: 0.7;
+}
+
+.btn-ghost:hover {
+  opacity: 1;
+}
+
+.btn-ghost:disabled {
+  opacity: 0.3;
+}
+
+.card {
+  background: white;
+  border: 1px solid rgba(14, 20, 14, 0.08);
+  border-radius: 1rem;
+  box-shadow: 0 1px 2px rgba(14, 20, 14, 0.04);
+}
